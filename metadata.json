@@ -1,0 +1,6 @@
+{
+  "name": "네온24 심야편의점 검문소",
+  "description": "심야 편의점 카운터에서 손님의 신분증, 쿠폰, 영수증 속 모순을 찾아 승인·거절하는 서스펜스 웹 게임",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
